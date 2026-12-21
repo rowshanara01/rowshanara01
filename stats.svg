@@ -49,7 +49,7 @@
     }
     @keyframes rankAnimation {
       from { stroke-dashoffset: 251.33; }
-      to { stroke-dashoffset: 151.95; }
+      to { stroke-dashoffset: 151.18; }
     }
     @keyframes scaleInAnimation {
       from { transform: translate(-5px, 5px) scale(0); }
